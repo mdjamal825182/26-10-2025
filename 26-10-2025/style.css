@@ -1,0 +1,17 @@
+
+.navbar .navbar-nav .nav-item .nav-link{
+    font-size: 18;
+    font-weight: 400;
+    color: black;
+}
+
+
+
+.navbar .navbar-nav .nav-item .nav-link:hover{
+    background-color: rgb(248, 97, 117);
+    color: aqua;
+    transition: ease-in 1s;
+    border-radius: 10px;
+
+
+}
